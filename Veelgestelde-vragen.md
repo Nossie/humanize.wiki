@@ -1,6 +1,6 @@
 # Veelgestelde vragen
 
-[English version](FAQ)
+[English](FAQ) · [Deutsch](Häufige-Fragen)
 
 ## Komt mijn tekst hierna door een AI-detector?
 
@@ -20,11 +20,11 @@ Ja. De commands zijn voor proza. Codeblokken, commando's en namen in backticks l
 
 ## Werkt het ook voor andere talen?
 
-Er zijn twee versies: `/humanize` voor Nederlands en `/humanize-en` voor Engels. Een deel van de regels werkt in elke taal, zoals de em dash en de chatbot-zinnen. Maar elke taal heeft eigen valkuilen, en die staan er voor andere talen niet in.
+Er zijn drie versies: `/humanize` voor Nederlands, `/humanize-en` voor Engels en `/humanize-de` voor Duits. Een deel van de regels werkt in elke taal, zoals de em dash en de chatbot-zinnen. Maar elke taal heeft eigen valkuilen, en die staan er voor andere talen niet in.
 
 ## Kan ik regels aanpassen of uitzetten?
 
-Ja. Pas de bestanden in `claude-code/` aan en draai `python3 scripts/build.py`. Dat maakt de versies voor Gemini, Codex en de chat opnieuw. Zie [CONTRIBUTING](https://github.com/Nossie/humanize/blob/main/CONTRIBUTING.md).
+Ja. Pas de bestanden in `claude-code/` aan en draai `python3 scripts/build.py`. Dat maakt de versies voor Claude-skills, Gemini, Codex en de chat opnieuw. Zie [CONTRIBUTING](https://github.com/Nossie/humanize/blob/main/CONTRIBUTING.md).
 
 ## Waarom hebben de regels vaste nummers?
 

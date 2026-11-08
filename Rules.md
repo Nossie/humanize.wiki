@@ -2,7 +2,7 @@
 
 These are the rules of `/humanize-en`, each with an example. The numbers are fixed. A new rule gets the next free number, even when it sits in an earlier group. That is why rule 28 sits between 9 and 10.
 
-[Nederlandse versie](Regels)
+[Nederlands](Regels) · [Deutsch](Regeln)
 
 ## How the command works
 

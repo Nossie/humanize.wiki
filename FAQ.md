@@ -1,6 +1,6 @@
 # FAQ
 
-[Nederlandse versie](Veelgestelde-vragen)
+[Nederlands](Veelgestelde-vragen) · [Deutsch](Häufige-Fragen)
 
 ## Will my text pass an AI detector afterwards?
 
@@ -20,11 +20,11 @@ Yes. The commands are for prose. Code blocks, commands and names in backticks st
 
 ## Does it work for other languages?
 
-There are two versions: `/humanize` for Dutch and `/humanize-en` for English. Some rules work in any language, like the em dash and the chatbot phrases. But every language has its own tells, and those aren't covered for other languages.
+There are three versions: `/humanize-en` for English, `/humanize` for Dutch and `/humanize-de` for German. Some rules work in any language, like the em dash and the chatbot phrases. But every language has its own tells, and those aren't covered for other languages.
 
 ## Can I change or switch off rules?
 
-Yes. Edit the files in `claude-code/` and run `python3 scripts/build.py`. That rebuilds the versions for Gemini, Codex and chat. See [CONTRIBUTING](https://github.com/Nossie/humanize/blob/main/CONTRIBUTING.md).
+Yes. Edit the files in `claude-code/` and run `python3 scripts/build.py`. That rebuilds the versions for Claude skills, Gemini, Codex and chat. See [CONTRIBUTING](https://github.com/Nossie/humanize/blob/main/CONTRIBUTING.md).
 
 ## Why do the rules have fixed numbers?
 

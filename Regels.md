@@ -2,7 +2,7 @@
 
 Dit zijn de regels van `/humanize`, met per regel een voorbeeld. De nummers zijn vast. Een nieuwe regel krijgt het eerstvolgende vrije nummer, ook als hij in een eerdere groep staat. Daarom staat regel 28 tussen 9 en 10.
 
-[English version](Rules)
+[English](Rules) · [Deutsch](Regeln)
 
 ## Hoe het command werkt
 
